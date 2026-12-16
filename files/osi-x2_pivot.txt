@@ -1,0 +1,5 @@
+RANTAIAN PIVOT:
+1) Email ops@gempita.mil -> Gravatar hash -> username "gops"
+2) username gops -> GitLab -> snippet awam #42
+3) Snippet (ROT13 of Base64):
+E2IgpTy0LHAHEagzqJkfK3VmLmOhK3Ocqz90K2AbLJyhKmWvBQW9

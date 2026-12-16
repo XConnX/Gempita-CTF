@@ -1,0 +1,2 @@
+panjang kunci: 6 bait
+ciphertext (hex): 92b0b8a5bca1b4968193aea7e6a5e6e1e2e4bbb28abeb0aca68aa7e6a5e6e1e28ae1e6e3e3a8

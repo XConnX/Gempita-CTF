@@ -1,0 +1,3 @@
+HTTP/1.1 200 OK
+Set-Cookie: session=R2VtcGl0YUNURntjMDBrMTNfMW5fN2gzX2gzNGQzcjVfN2UyOH0=; HttpOnly
+Content-Type: text/html

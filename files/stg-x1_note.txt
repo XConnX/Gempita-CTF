@@ -1,0 +1,1 @@
+LSB dilindungi: setiap bait di-XOR dengan 0x5A sebelum dibenamkan.

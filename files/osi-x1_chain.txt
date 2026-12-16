@@ -1,0 +1,5 @@
+RANTAIAN RECON
+1) Username "gempita_dev" dijumpai di forum.
+2) Username sama di GitHub -> repo "notes" -> fail SECRET.md
+3) Kandungan SECRET.md (Base85):
+M`dkrX>?&jR7QJkb!;~=Uo|%~a9?sWV=!)CV`yP%ZeL_KIW&C

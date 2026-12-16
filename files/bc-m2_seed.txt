@@ -1,0 +1,2 @@
+Frasa benih ditemui. Indeks perkataan (BIP-39, ringkas) = kod ASCII flag:
+71 101 109 112 105 116 97 67 84 70 123 109 110 51 109 48 110 49 99 95 119 111 114 100 95 49 110 100 49 99 51 53 95 52 57 52 55 125

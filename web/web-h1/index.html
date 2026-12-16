@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portal Operasi</title><link rel="stylesheet" href="style.css"></head><body><h1>Portal Operasi</h1><div class="box"><div id="out">Memuatkan...</div></div>
+<script>
+var _0x=['M2c=','cG0=','dDE=','XzQ=','M3M=','cmM=','dDM='];
+function secret(){return _0x.map(a=>atob(a).split('').reverse().join('')).join('')}
+function djb2(s){let h=5381;for(const c of s)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h.toString(16)}
+function load(){
+ let t=localStorage.getItem('token')||'';
+ let [p,sig]=t.split('.');
+ if(p&&sig&&djb2(atob(p)+secret())===sig){
+   let role=JSON.parse(atob(p)).role;
+   if(role==='admin'){var d='205600005800551c2775181403060000092f0445533140573c45031f545d32164418580047500041064138505c465509',s='',k=secret();for(let i=0;i<d.length;i+=2)s+=String.fromCharCode(parseInt(d.substr(i,2),16)^k.charCodeAt((i/2)%k.length));document.getElementById('out').innerHTML='<div class=flag>'+s+'</div>';return;}
+ }
+ document.getElementById('out').textContent='Token tidak sah atau bukan admin.';
+}
+load();
+</script></body></html>

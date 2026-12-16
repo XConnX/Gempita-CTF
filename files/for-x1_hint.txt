@@ -1,0 +1,1 @@
+Dump firmware. Blok selepas penanda "FLAG" di-XOR dengan kunci 4-bait berulang: 37 13 5A 9C.

@@ -1,0 +1,16 @@
+From: ops@gempita.mil
+To: hq@gempita.mil
+Subject: Laporan
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="X"
+
+--X
+Content-Type: text/plain
+
+Lihat lampiran.
+--X
+Content-Type: application/octet-stream; name="flag.bin"
+Content-Transfer-Encoding: base64
+
+R2VtcGl0YUNURnszbTQxbF80Nzc0Y2htM243X2I0NTM2NF8zMjYwfQ==
+--X--

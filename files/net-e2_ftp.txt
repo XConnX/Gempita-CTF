@@ -1,0 +1,6 @@
+Log FTP (port 21):
+220 Gempita FTP sedia
+USER logistik
+331 Password diperlukan
+PASS GempitaCTF{ftp_cl34r73x7_l0g1n_ff61}
+230 Login berjaya

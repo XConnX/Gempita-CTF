@@ -1,0 +1,6 @@
+Paste awam dijumpai (dumpz.io/x9f2):
+# backup konfigurasi portal
+host=10.0.0.9
+user=admin
+# jangan commit ini
+API_KEY=R2VtcGl0YUNURntwNDU3M2Ixbl9sMzRrX2R1bXBfODNmZX0=

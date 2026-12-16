@@ -1,0 +1,2 @@
+Kandungan IPFS (CID): bi5sw24djorqugvcgpmyxazrvl5rtczc7mi2dkmztgjpwgmdog4zw4n27mjsdgzl5
+Nota: buang awalan "b" (penanda base32 multibase), kemudian nyahkod.

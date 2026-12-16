@@ -1,0 +1,5 @@
+DOSIER: Sasaran "XConnX"
+- Pencipta Gempita CTF
+- Akaun diketahui: GitHub (XConnX)
+- Perisik: sasaran ada laman "About Me" peribadi.
+- Nota: apa yang dipaparkan di skrin bukan semua kandungan halaman.

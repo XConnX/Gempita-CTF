@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawasan Ahli</title><link rel="stylesheet" href="style.css"></head><body><h1>Kawasan Ahli</h1><div class="box"><div id="out"></div></div>
+<script>
+const get=n=>(document.cookie.split('; ').find(c=>c.startsWith(n+'='))||'').split('=')[1];
+if(!get('role')) document.cookie='role=guest; path=/';
+const role=get('role')||'guest', d='260100190715052e3d281a075d5905505758360f130132075e563b585a0d14165c5e173e5d5a5f561c';
+const out=document.getElementById('out');
+if(role==='admin'){let s='';for(let i=0;i<d.length;i+=2)s+=String.fromCharCode(parseInt(d.substr(i,2),16)^role.charCodeAt((i/2)%role.length));out.innerHTML='<p>Selamat kembali, admin.</p><div class="flag">'+s+'</div>';}
+else out.innerHTML='<p>Helo, <b>'+role+'</b>. Hanya <b>admin</b> boleh lihat rahsia.</p>';
+</script></body></html>

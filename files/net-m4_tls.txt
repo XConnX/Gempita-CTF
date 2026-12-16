@@ -1,0 +1,4 @@
+TLS ClientHello (dinyahkod separa):
+  Version: TLS 1.2
+  Extension: server_name
+    server_name: i5sw24djorqugvcgpm3wynk7gvxdcxzvgnzhmm3sl5xdi3jtl4ydeytcpu.gempita.mil

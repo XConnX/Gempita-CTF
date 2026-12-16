@@ -1,0 +1,4 @@
+Dua "kunci" dikongsi secara berasingan (secret sharing XOR):
+key_A = 0x1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f
+key_B = 0x587a726f766b7e5c4b5964672f6d4028682f406f6d2e692b282c40747a666c407979792962
+Nota: flag = key_A XOR key_B

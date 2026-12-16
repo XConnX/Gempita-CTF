@@ -1,0 +1,2 @@
+console.log("ready");
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjogMywgInNvdXJjZXMiOiBbImFwcC50cyJdLCAiZmxhZyI6ICJHZW1waXRhQ1RGe2o0djQ1Y3IxcDdfNTB1cmMzX200cF9kYTBmfSJ9

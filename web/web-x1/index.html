@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kubu Siber</title><link rel="stylesheet" href="style.css"></head><body><h1>Kubu Siber</h1><div class="box"><div id="pw"><span data-k="109"></span><span data-k="101"></span><span data-k="114"></span><span data-k="100"></span><span data-k="101"></span><span data-k="107"></span><span data-k="97"></span><span data-k="50"></span><span data-k="48"></span><span data-k="50"></span><span data-k="54"></span></div><div id="o">Memuatkan...</div></div>
+<script>
+const pw=[...document.querySelectorAll('#pw span')].map(s=>String.fromCharCode(+s.dataset.k)).join('');
+const d='2a001f140c1f007164744d0e0943570b5c3e415956533206001d155c516d535a020109410a02583e5400040510';let s='';for(let i=0;i<d.length;i+=2)s+=String.fromCharCode(parseInt(d.substr(i,2),16)^pw.charCodeAt((i/2)%pw.length));
+window._flag=s;document.getElementById('o').textContent='Rahsia dimuatkan ke memori.';
+</script></body></html>

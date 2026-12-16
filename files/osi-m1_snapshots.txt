@@ -1,0 +1,7 @@
+Snapshot Wayback Machine bagi gempita.mil:
+
+[2026-01-10 — versi lama]
+<footer>Hubungi kami: ops@gempita.mil · Kod akses lama: GempitaCTF{w4yb4ck_machine_d1ff_3240}</footer>
+
+[2026-06-01 — versi semasa]
+<footer>Hubungi kami: ops@gempita.mil</footer>

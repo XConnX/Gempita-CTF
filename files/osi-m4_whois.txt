@@ -1,0 +1,5 @@
+Domain: gempita.mil
+Registrant: XConnX
+Registrant Email: ops@gempita.mil
+Comment: I5SW24DJORQUGVCGPN3WQMBRGVPXEM3HGE2TO4RUNY3V63RQG4ZV6NZVGQZH2===
+Name Server: ns1.gempita.mil

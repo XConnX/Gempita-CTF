@@ -1,0 +1,8 @@
+Trafik DHCP:
+  DHCP Request  Option 12 (Hostname): node-47656d706974
+  DHCP Request  Option 12 (Hostname): node-614354467b64
+  DHCP Request  Option 12 (Hostname): node-6863705f686f
+  DHCP Request  Option 12 (Hostname): node-73746e616d65
+  DHCP Request  Option 12 (Hostname): node-5f3070373130
+  DHCP Request  Option 12 (Hostname): node-6e5f62656439
+  DHCP Request  Option 12 (Hostname): node-7d

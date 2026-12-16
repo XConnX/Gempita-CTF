@@ -1,0 +1,7 @@
+{
+  "event": "FlagSet",
+  "topics": [
+    "0x5dd87ca0b25c49fa8ec92ebfdae4bbce5305825f19edc0f9e0fb1fa33f0f3378"
+  ],
+  "data": "0x47656d706974614354467b6576656e745f746f7069635f686173685f6865785f613039387d"
+}

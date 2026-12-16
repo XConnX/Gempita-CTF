@@ -1,0 +1,5 @@
+HTTP/1.1 200 OK
+Server: nginx
+X-Powered-By: Gempita
+X-Flag: GempitaCTF{cu570m_h77p_h34d3r_34da}
+Content-Type: text/html

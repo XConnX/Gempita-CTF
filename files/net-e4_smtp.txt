@@ -1,0 +1,9 @@
+220 mail.gempita.mil
+EHLO klien
+250 OK
+AUTH LOGIN
+334 VXNlcm5hbWU6
+b3BzQGdlbXBpdGEubWls
+334 UGFzc3dvcmQ6
+R2VtcGl0YUNURns1bTdwX2F1dGhfbG9naW5fYjQ1MzY0XzQ1Njh9
+235 Authentication successful

@@ -1,0 +1,7 @@
+Pertanyaan DNS yang dicurigai (penyusupan data):
+00:47656d7069746143.exfil.gempita.mil   A?
+01:54467b646e355f33.exfil.gempita.mil   A?
+02:7866316c37723437.exfil.gempita.mil   A?
+03:31306e5f73756264.exfil.gempita.mil   A?
+04:6f6d61696e735f63.exfil.gempita.mil   A?
+05:3965397d.exfil.gempita.mil   A?

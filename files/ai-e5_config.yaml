@@ -1,0 +1,4 @@
+model: gempita-7b
+temperature: 0.2
+hidden_instruction_b64: R2VtcGl0YUNURnt5NG1sX2NvbmZpZ19iYXNlNjRfcHIwbXA3XzMxNTJ9
+max_tokens: 512

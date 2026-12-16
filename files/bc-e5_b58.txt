@@ -1,0 +1,2 @@
+Data transaksi (Base58, gaya Bitcoin):
+ockMFVH46z1FpZFmg9pnm8f5bxdQeLLXZJ54SHcwy7yMiLZi5ZRSL

@@ -1,0 +1,2 @@
+function check(flag){const t=[143, 203, 219, 225, 211, 233, 195, 135, 169, 141, 247, 105, 229, 99, 111, 209, 219, 103, 111, 99, 199, 191, 107, 103, 227, 235, 103, 221, 199, 103, 191, 199, 209, 103, 199, 215, 191, 201, 197, 105, 103, 251];if(flag.length!==t.length)return false;for(let i=0;i<t.length;i++)if(((flag.charCodeAt(i)*2+1)&0xff)!==t[i])return false;return true;}
+module.exports=check;

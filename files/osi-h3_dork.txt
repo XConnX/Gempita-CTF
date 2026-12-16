@@ -1,0 +1,8 @@
+Dork: site:gempita.mil ext:env OR ext:bak
+
+Hasil (cache):
+[CACHE] gempita.mil/.env.bak
+  DB_PASS=***
+  # rotated
+  LEGACY_KEY=GempitaCTF{google_d0rk_c4ch3_5n1pp37_c05f}
+  (snippet dipotong)

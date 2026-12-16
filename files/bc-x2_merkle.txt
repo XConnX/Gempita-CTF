@@ -1,0 +1,8 @@
+Daun Merkle (data hex, kiri→kanan):
+leaf[0] = 47656d7069746143
+leaf[1] = 54467b6d65726b6c
+leaf[2] = 655f6c3334665f72
+leaf[3] = 65636f6e73747275
+leaf[4] = 6374696f6e5f6564
+leaf[5] = 63347d
+root = (abaikan)

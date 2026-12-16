@@ -1,0 +1,5 @@
+Aliran TCP (HTTP) — port 80
+GET /dashboard HTTP/1.1
+Host: portal.gempita.mil
+Authorization: Basic b3BlcmF0b3I6R2VtcGl0YUNURntodHRwX2Jhc2ljXzR1N2hfYjQ1MzY0X2RhOWV9
+User-Agent: curl/8.4

@@ -1,0 +1,4 @@
+Bingkai WebSocket (teks):
+  FIN=1 opcode=0x1 MASK=1
+  masking-key: 37 37 37 37
+  payload (masked hex): 70525a475e43567463714c4004550207545c0400685145035a046847034e5b07035368015253044a

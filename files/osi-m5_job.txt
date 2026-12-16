@@ -1,0 +1,5 @@
+IKLAN KERJA — Jurutera DevOps (Gempita)
+Kelayakan: Linux, Docker, CI/CD
+Nota dalaman (tersalin ke iklan awam):
+  jenkins: http://ci.internal.gempita.mil
+  token demo: R2VtcGl0YUNURntqb2JfcG9zdGluZ18xbjczcm40bF9sZWFrX2YyMzR9

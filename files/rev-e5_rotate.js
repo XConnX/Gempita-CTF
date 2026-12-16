@@ -1,0 +1,2 @@
+function check(flag){const t=[58, 43, 107, 131, 75, 163, 11, 26, 162, 50, 219, 19, 137, 185, 187, 137, 169, 153, 250, 147, 129, 185, 161, 185, 153, 250, 99, 153, 51, 185, 250, 145, 27, 201, 137, 235];if(flag.length!==t.length)return false;for(let i=0;i<t.length;i++){let b=flag.charCodeAt(i);if((((b<<3)|(b>>5))&0xff)!==t[i])return false;}return true;}
+module.exports=check;

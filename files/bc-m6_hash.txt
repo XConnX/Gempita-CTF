@@ -1,0 +1,2 @@
+Komitmen pada rantai (keccak/sha3-256): caed9eada3b8bf469a42d8a32e0d333244e20505fb74fccea5091968cb68e2bb
+Petunjuk: pra-imej ialah flag Gempita. Sahkan dengan mengira hash flag calon.

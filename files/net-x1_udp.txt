@@ -1,0 +1,11 @@
+Aliran UDP tersuai. Nota penghantar: "payload di-XOR dengan nama operasi."
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=00202020
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=20202004
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=110b2b31
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=3b33182e
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=7e297c63
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=33747120
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=0f792272
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=351a3834
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=390b7724
+UDP 10.0.0.5:4444 -> 10.0.0.9:4444 payload=76292d

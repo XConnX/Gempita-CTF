@@ -1,0 +1,11 @@
+Capture konvoi (ringkasan aliran):
+1  10.0.0.5:51234 -> 10.0.0.1:80  TCP SYN
+2  GET /status HTTP/1.1  Host: portal.gempita.mil
+3  10.0.0.5:51235 -> 10.0.0.1:80  TCP SYN
+4  POST /login HTTP/1.1
+   Host: portal.gempita.mil
+   Content-Type: application/x-www-form-urlencoded
+   Content-Length: 58
+
+   username=operator&password=GempitaCTF{h77p_creds_1n_traffic_df03}
+5  HTTP/1.1 302 Found  Location: /dashboard

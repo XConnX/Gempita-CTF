@@ -1,0 +1,14 @@
+$ git log --oneline --all
+a1b2c3d (HEAD) Buang fail konfigurasi yang terlepas
+e4f5a6b Tambah modul semboyan
+0011223 Commit awal
+
+$ git show 0011223 -- config/.env
+diff --git a/config/.env b/config/.env
+new file mode 100644
+--- /dev/null
++++ b/config/.env
+@@ -0,0 +1,3 @@
++DB_HOST=10.0.0.9
++DB_USER=gempita
++PORTAL_SECRET=GempitaCTF{git_never_f0rg375_53cr375_a90a}

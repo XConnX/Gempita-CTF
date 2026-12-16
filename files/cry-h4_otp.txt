@@ -1,0 +1,3 @@
+mesej1 (teks asal, bocor): OPERATION ORDER: convoy moves at 0600 hours from Camp Sungai Besi to the northern sector, all units acknowledge.
+mesej1 (cipher hex): d6c9dccbd8cdd0d6d7b9d6cbdddccba3b9faf6f7eff6e0b9f4f6effceab9f8edb9a9afa9a9b9f1f6ecebeab9ffebf6f4b9daf8f4e9b9caecf7fef8f0b9dbfceaf0b9edf6b9edf1fcb9f7f6ebedf1fcebf7b9eafcfaedf6ebb5b9f8f5f5b9ecf7f0edeab9f8faf2f7f6eef5fcfdfefcb7
+mesej2 (cipher hex): defcf4e9f0edf8dacddfe2f7aaefaaebc6ebfceceafcc6adc6a9f7aac6aea8f4aac6e9adfdc6fcf8acfce4

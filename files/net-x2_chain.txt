@@ -1,0 +1,7 @@
+Penyusupan berlapis (DNS → hex → Base64):
+  A? 5232567463476c305955.t.gempita.mil
+  A? 4e55526e747464577830.t.gempita.mil
+  A? 61563977636d39306232.t.gempita.mil
+  A? 4e766246387a65475978.t.gempita.mil
+  A? 6246396a61445178626c.t.gempita.mil
+  A? 39694e6a497766513d3d.t.gempita.mil

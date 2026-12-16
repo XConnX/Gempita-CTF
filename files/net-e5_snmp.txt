@@ -1,0 +1,4 @@
+Imbasan SNMP:
+sysDescr.0 = "Router Gempita"
+sysContact.0 = "ops"
+community (dari tangkapan) = GempitaCTF{5nmp_c0mmun17y_57r1ng_cd09}

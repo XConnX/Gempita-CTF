@@ -1,0 +1,7 @@
+Shodan: 203.0.113.9
+Port 8080/tcp
+HTTP/1.1 200 OK
+Server: GempitaPortal/2.1
+X-Debug-Token: GempitaCTF{5h0d4n_b4nn3r_gr4b_f36e}
+
+Port 22/tcp OpenSSH 9.0

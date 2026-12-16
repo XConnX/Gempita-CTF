@@ -1,0 +1,2 @@
+Data ter-RLP (hex): a447656d706974614354467b726c705f6c656e6774685f70723366317833645f316334647d
+Nota: bait pertama = 0x80 + panjang string.

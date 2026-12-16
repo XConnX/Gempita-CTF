@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /rahsia-2ce755/
+# nota: GempitaCTF{robots_7x7_d154ll0w_e335}
